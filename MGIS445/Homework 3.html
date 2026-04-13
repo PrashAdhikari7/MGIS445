@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Wikipedia Cards</title>
+
+    <style>
+        body {
+            background-color: aqua;
+            font-family: sans-serif;
+        }
+
+        .flex-container {
+            display: flex;
+            justify-content: left;
+            flex-direction: row;
+            align-items: flex-start;
+        }
+
+        .card {
+            background-color: white;
+            margin: 10px;
+            padding: 10px;
+            width: 250px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+        }
+
+        .badge {
+            background-color: DodgerBlue;
+            color: white;
+            padding: 5px;
+            margin-top: 10px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+
+        .badge a {
+            color: white;
+            text-decoration: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<h1>Wikipedia Highlights</h1>
+
+<div class="flex-container">
+
+    <!-- Card 1 -->
+    <div class="card">
+        <img src="grover.jpg" alt="Grover">
+        <h2>Grover</h2>
+        <p>Grover is a blue character from Sesame Street.</p>
+        <div class="badge">
+            <a href="https://en.wikipedia.org/wiki/Grover" target="_blank">
+                Wikipedia Page
+            </a>
+        </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/2008_BMW_M3_Coupe.jpg/640px-2008_BMW_M3_Coupe.jpg" alt="BMW M3">
+        <h2>BMW M3</h2>
+        <p>The BMW M3 is a high-performance sports car.</p>
+        <div class="badge">
+            <a href="https://en.wikipedia.org/wiki/BMW_M3" target="_blank">
+                Wikipedia Page
+            </a>
+        </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Momo_nepal.JPG/640px-Momo_nepal.JPG" alt="Momo">
+        <h2>Momo</h2>
+        <p>Momo is a popular Nepali dumpling.</p>
+        <div class="badge">
+            <a href="https://en.wikipedia.org/wiki/Momo_(food)" target="_blank">
+                Wikipedia Page
+            </a>
+        </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/RIT_Student_Alumni_Union.jpg/640px-RIT_Student_Alumni_Union.jpg" alt="RIT">
+        <h2>RIT</h2>
+        <p>Rochester Institute of Technology is in New York.</p>
+        <div class="badge">
+            <a href="https://en.wikipedia.org/wiki/Rochester_Institute_of_Technology" target="_blank">
+                Wikipedia Page
+            </a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
